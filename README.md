@@ -4,7 +4,7 @@
 
 A mod loader for **Dirt Town**. Play with up to 8 people, run plugins, and share mods with the friends who join you.
 
-Made by **Savage**, TikTok [@_onlysavage_](https://www.tiktok.com/@_onlysavage_)
+Made by **Savage**, TikTok [@\_onlysavage\_](https://www.tiktok.com/@_onlysavage_)
 
 **[Download Savage Loader 1.5.0](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip)** (zip, with an install guide) · [What changed](CHANGELOG.md) · [Report a problem](https://github.com/ITSONLYSAVAGE/Savage-Loader/issues)
 
@@ -104,7 +104,7 @@ Close the game. Delete `version.dll` and `plugins\player_limit.dll`. Your mods a
 
 ## Credits
 
-- **Savage**, TikTok [@_onlysavage_](https://www.tiktok.com/@_onlysavage_): Savage Loader
+- **Savage**, TikTok [@\_onlysavage\_](https://www.tiktok.com/@_onlysavage_): Savage Loader
 - **veilednet / keemm4**: the [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader), which this is based on
 - **Fabinext**: the Dirt Town Community Loader, which this is also based on
 - **Omar Cornut**: [Dear ImGui](https://github.com/ocornut/imgui)
