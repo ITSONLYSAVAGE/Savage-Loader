@@ -1,5 +1,10 @@
 # What changed
 
+## Savage Loader 1.5.1
+
+- The Mods & plugins list is black and white now, and every mod and plugin has an on and off switch.
+- A switch that needs a restart shows the new setting right away, and the list says to start the game again.
+
 ## Savage Loader 1.5.0
 
 - The loader updates itself. When a new version is out it asks on the main menu, downloads it, checks its signature, and starts the game again. The version you had stays as version.dll.old.

@@ -6,7 +6,7 @@ A mod loader for **Dirt Town**. Play with up to 8 people, run plugins, and share
 
 Made by **Savage**, TikTok [@\_onlysavage\_](https://www.tiktok.com/@_onlysavage_)
 
-**[Download Savage Loader 1.5.0](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip)** (zip, with an install guide) · [What changed](CHANGELOG.md) · [Report a problem](https://github.com/ITSONLYSAVAGE/Savage-Loader/issues)
+**[Download Savage Loader 1.5.1](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip)** (zip, with an install guide) · [What changed](CHANGELOG.md) · [Report a problem](https://github.com/ITSONLYSAVAGE/Savage-Loader/issues)
 
 > Unofficial. Not made or supported by the developers of Dirt Town.
 
@@ -38,7 +38,7 @@ The `updates` folder is for the loader itself. You do not need anything from it.
 2. Download [Savage_Loader_for_Friends.zip](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip). Right-click it > Properties, and tick **Unblock** if the box is there. Then unzip it.
 3. In Steam, right-click Dirt Town > Manage > Browse local files.
 4. Open the folder "COPY THESE INTO DIRT TOWN" from the zip. Copy `version.dll` and the `plugins` folder from it into the game folder, next to `dirttown.exe`. Already have a `version.dll` from another loader? Rename it to `version.old` first.
-5. Start the game. The main menu says "Savage Loader 1.5.0 loaded".
+5. Start the game. The main menu says "Savage Loader 1.5.1 loaded".
 
 Everybody who plays together should have the same version.
 
