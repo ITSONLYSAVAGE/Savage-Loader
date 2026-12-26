@@ -1,0 +1,6 @@
+SAVAGE-UPDATE 1
+version 1.5.0
+size 3116032
+sha256 6485254c7f6ac8cc09fe9d596fbb91eae50b0f32956da11e0f32c476d1e050a6
+news The first version that updates itself.
+signature 41b5d550358fc955f91c6c3048f97ff76650e6158a13e51852c35c903b5ec1ece8728dab42a235755e8d4a01735ca0810f0e5bd1dcf43dcd9e7e593a8c229480
