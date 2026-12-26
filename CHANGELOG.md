@@ -87,5 +87,4 @@ Based on Dirt Town Mod Loader 4.1.3 (veilednet), with the mod list of the Dirt T
 - Auto update: support for new game builds is downloaded as addresses, checked against the game's bytes, used at the next start.
 - Mod sharing: who joins a lobby can download the host's loader mods.
 - Supports the game builds, F10 menu and SDK (API v5) of Dirt Town Mod Loader 4.1.3.
-- Builds with clang and mingw-w64 (`build.sh`).
 
