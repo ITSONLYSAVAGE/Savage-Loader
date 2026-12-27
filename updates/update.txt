@@ -1,6 +1,6 @@
 SAVAGE-UPDATE 1
-version 1.5.1
-size 3121152
-sha256 268f639cf4b002619e833587f285ad5b4197249f493765ade28b212f396ee8d3
-news Mods & plugins is black and white now, with on and off switches.
-signature 712ca69669c1f11f2b96d11dfd53499ba487690d3557e9c67c4b04621143e44656b71b395efc28b7a9967ffa588181d53a40ba50db48544dfb4b3976c6ca0901
+version 1.6.0
+size 3137536
+sha256 8afc49b612fd695c876024dd6cdd0ff868d4b0fc688ed3658625bb113013e594
+news Faster with lots of loose dirt, smoother frames, and an FPS meter on F3.
+signature a247dc63ae5d2dfc1260a631248f7eea1d7dcb4b930561b952cc67faf6f61b54096aeacd03683980cd8c938d1076a142fe8e70f40c2b7655da523f0efca67d0f
