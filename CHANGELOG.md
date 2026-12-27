@@ -1,5 +1,13 @@
 # What changed
 
+## Savage Loader 1.6.0
+
+- **Loose dirt limit.** Lots of loose dirt is what slows big jobs down most. When the game gets slow, dirt lying still now turns back into solid ground sooner, and the game does less work on the rest. No dirt is taken away. When the game runs well again, everything goes back to normal.
+- **Smoother frames.** A late frame is shown right away instead of waiting for the screen's next beat.
+- **FPS meter** on F3: frame rate, longest frame, loose dirt, and the slowest mod. The key can be changed in `mod_configs\mod_loader.ini`.
+- The first two have a switch in Mods & plugins.
+- Each player's game handles its own dirt, so everybody in the lobby should update.
+
 ## Savage Loader 1.5.1
 
 - The Mods & plugins list is black and white now, and every mod and plugin has an on and off switch.
