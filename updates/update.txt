@@ -1,6 +1,12 @@
 SAVAGE-UPDATE 1
-version 1.6.1
-size 3140096
-sha256 b2bdbe2b911726ad0f2442dfae29303fe6b4865314a7ccf7a209e0a9e089d10b
-news Fixes slow motion: below 60 fps you walk, drive and dig at the right speed again.
-signature beed2c9ceac62b1d00f312838aabe6af80a805bc6c74b951f3f26f94ff23f9f3c1d1624eab7373ed49bc11a10aae9a24f278059f0e3ecf15420d760aff89c727
+version 1.7.0
+size 3307008
+sha256 6ea0f63b5b29137f2ad715e3b0b92942b0630ea1f7575700ea1bfabf995eba44
+news New: host with certain mods, pick single mods to send with F2, keep or delete a host's mods after a game, and revert to an older version if an update is bugged. Fixed: joining players are not asked for Workshop mods the host switched off.
+new 1.7.0 Host with certain mods: switch off the mods you don't want before you host, so it loads faster.
+new 1.7.0 F2 lets you pick single mods to send to the host.
+new 1.7.0 After you leave a game, choose which of the host's mods to keep or delete.
+new 1.7.0 Revert to last version, in case an update is bugged.
+new 1.7.0 Updates now tell you what is new and what got fixed.
+fix 1.7.0 Players who join are no longer asked to get Workshop mods the host has switched off.
+signature 50c2f8030968a6547574264cfdee9a7e7829fa7b243d1201d12e36eb45265da8dbd68eb9dbd4f8fbee9720a179583ed3f831f780e33e13b12a95994d71ce0aa1
