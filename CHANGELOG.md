@@ -1,5 +1,14 @@
 # What changed
 
+## Savage Loader 1.7.0
+
+- **Host with certain mods.** A new button in Multiplayer > Host a game. It lists every mod on your PC with a switch, so you can leave out the big ones before you host. The others stay off until you press All back on in the main menu or start the game again. Your MODS page stays as it is.
+- **Mods you got from hosts.** Back on the main menu after somebody else's game, a list shows what you downloaded for it. Keep what you like, delete the rest from your PC.
+- **Pick what you send.** F2 as a guest shows your mods with a switch each. Only the ones you switch on are offered to the host.
+- **Revert to last version.** A new button on the main menu lists the older versions of the loader and switches to the one you pick.
+- When an update is offered, the question lists what is new and what was fixed.
+- Joining players are no longer asked to get Workshop mods that the host has switched off.
+
 ## Savage Loader 1.6.1
 
 - **Full speed.** Below 60 fps the game went into slow motion: you walk, drive and dig slower than you should. Now it keeps its right speed down to about 30 fps. It has a switch in Mods & plugins.
