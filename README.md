@@ -6,7 +6,7 @@ A mod loader for **Dirt Town**. Play with up to 8 people, run plugins, and share
 
 Made by **Savage**, TikTok [@\_onlysavage\_](https://www.tiktok.com/@_onlysavage_)
 
-**[Download Savage Loader 1.6.0](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip)** (zip, with an install guide) · [What changed](CHANGELOG.md) · [Report a problem](https://github.com/ITSONLYSAVAGE/Savage-Loader/issues)
+**[Download Savage Loader 1.6.1](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip)** (zip, with an install guide) · [What changed](CHANGELOG.md) · [Report a problem](https://github.com/ITSONLYSAVAGE/Savage-Loader/issues)
 
 > Unofficial. Not made or supported by the developers of Dirt Town.
 
@@ -20,6 +20,7 @@ Made by **Savage**, TikTok [@\_onlysavage\_](https://www.tiktok.com/@_onlysavage
 - **Works with existing mods.** Runs mods made for the Dirt Town Mod Loader 4.1.3 and the Community Loader, folder or zip.
 - **DLL check.** Before a DLL runs, your antivirus is asked, and the file is looked at for things a mod rarely needs.
 - **Updates itself.** Asks you when a new version is out. It also downloads support for new game versions.
+- **No slow motion.** Below 60 fps the game itself slows down. The loader keeps you walking, driving and digging at the right speed, down to about 30 fps.
 - **Faster with lots of dirt.** Big piles of loose dirt settle back into the ground sooner when the game gets slow. F3 shows an FPS meter.
 - **Your IP stays hidden from other players.** Connections go through Steam's relay servers.
 
@@ -39,7 +40,7 @@ The `updates` folder is for the loader itself. You do not need anything from it.
 2. Download [Savage_Loader_for_Friends.zip](https://github.com/ITSONLYSAVAGE/Savage-Loader/raw/main/download/Savage_Loader_for_Friends.zip). Right-click it > Properties, and tick **Unblock** if the box is there. Then unzip it.
 3. In Steam, right-click Dirt Town > Manage > Browse local files.
 4. Open the folder "COPY THESE INTO DIRT TOWN" from the zip. Copy `version.dll` and the `plugins` folder from it into the game folder, next to `dirttown.exe`. Already have a `version.dll` from another loader? Rename it to `version.old` first.
-5. Start the game. The main menu says "Savage Loader 1.6.0 loaded".
+5. Start the game. The main menu says "Savage Loader 1.6.1 loaded".
 
 Everybody who plays together should have the same version.
 

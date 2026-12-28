@@ -1,5 +1,11 @@
 # What changed
 
+## Savage Loader 1.6.1
+
+- **Full speed.** Below 60 fps the game went into slow motion: you walk, drive and dig slower than you should. Now it keeps its right speed down to about 30 fps. It has a switch in Mods & plugins.
+- The FPS meter (F3) shows the game speed. 100% is right, less is slow motion.
+- It cannot make a frame faster: when a mod or a map takes more time than your PC has, the game is still slow.
+
 ## Savage Loader 1.6.0
 
 - **Loose dirt limit.** Lots of loose dirt is what slows big jobs down most. When the game gets slow, dirt lying still now turns back into solid ground sooner, and the game does less work on the rest. No dirt is taken away. When the game runs well again, everything goes back to normal.
